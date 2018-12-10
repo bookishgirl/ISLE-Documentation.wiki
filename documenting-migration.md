@@ -1,0 +1,10 @@
+1st:
+set-up single AWS server (m5 ...) with Ubuntu 1804
+following install_on_ubuntu_1804.md
+
+Install server prereqs YES
+* as root:
+* enable Universe repo
+* update/upgrade apt-get and then install openssl git htop ntp wget curl nano apt-transport-https ca-certificates software-properties-common docker.io docker-compose
+
+
