@@ -7,4 +7,17 @@ Install server prereqs YES
 * enable Universe repo
 * update/upgrade apt-get and then install openssl git htop ntp wget curl nano apt-transport-https ca-certificates software-properties-common docker.io docker-compose
 
+Created Islandora user and group
+Setup SSH access
+
+Created Docker group and added Islandora user to the group
+
+Cloned ISLE repo to /opt directory
+
+Now going through upgration.md
+
+
+
+
+
 
