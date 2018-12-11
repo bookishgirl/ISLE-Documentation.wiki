@@ -14,6 +14,8 @@ Created Docker group and added Islandora user to the group
 
 Cloned ISLE repo to /opt directory
 
+Certs installed
+
 Now going through upgration.md
 
 
